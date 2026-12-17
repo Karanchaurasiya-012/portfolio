@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karan Chaurasiya — Java Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Karan Chaurasiya, Software Engineer working with Java, Spring Boot, Next.js, React.js, REST APIs and MongoDB." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    // Apply saved theme before paint to avoid a flash
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t) t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" aria-label="Karan Chaurasiya — home">KC<span>.</span></a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle light / dark theme">
+          <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow reveal">Hi, I'm</p>
+          <h1 class="reveal">Karan Chaurasiya</h1>
+          <p class="hero-role reveal">
+            <span class="mono">&gt;</span> <span id="typed" aria-live="polite">Java Full-Stack Developer</span><span class="caret" aria-hidden="true"></span>
+          </p>
+          <p class="hero-sub reveal">
+            Software Engineer building full-stack web applications with
+            <strong>Java</strong>, <strong>Spring Boot</strong>, <strong>Next.js</strong>,
+            <strong>React.js</strong>, <strong>REST APIs</strong> and <strong>MongoDB</strong>.
+          </p>
+          <div class="hero-cta reveal">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="Karan_Chaurasiya.pdf" class="btn btn-ghost" download>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              Download Resume
+            </a>
+          </div>
+          <div class="socials reveal">
+            <a href="https://github.com/Karanchaurasiya-012" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.2-3.1-.1-.4-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.2 1.9 1.2 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/karan-chaurasiya-74516232b/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>
+            </a>
+            <a href="mailto:karanchaurasiya.012@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-card reveal" aria-hidden="true">
+          <div class="code-window">
+            <div class="code-bar"><i></i><i></i><i></i><span>Developer.java</span></div>
+<pre class="code"><code><span class="k">public class</span> <span class="t">Developer</span> {
+  <span class="t">String</span> name = <span class="s">"Karan Chaurasiya"</span>;
+  <span class="t">String</span> role = <span class="s">"Java Full-Stack Developer"</span>;
+  <span class="t">String</span>[] backend = {
+    <span class="s">"Java"</span>, <span class="s">"Spring Boot"</span>, <span class="s">"REST APIs"</span>
+  };
+  <span class="t">String</span>[] frontend = {
+    <span class="s">"React.js"</span>, <span class="s">"Next.js"</span>, <span class="s">"Tailwind CSS"</span>
+  };
+  <span class="t">String</span>[] data = {
+    <span class="s">"PostgreSQL"</span>, <span class="s">"MongoDB"</span>, <span class="s">"Redis"</span>
+  };
+}</code></pre>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About"><span></span></a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="mono">01.</span> About Me</h2>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              Software Engineer with <strong>6 months of professional experience</strong> and
+              <strong>2 years of hands-on software development</strong> building full-stack web
+              applications. Proficient in Java, Spring Boot, Next.js, React.js, REST APIs, and MongoDB.
+            </p>
+            <p>
+              At <strong>CoolBoots Media</strong>, delivered customer portals, admin dashboards, payment
+              and subscription APIs, and AWS S3 integrations. Also built a multi-service
+              <strong>Document Intelligence RAG platform</strong> with Spring Boot, Next.js, PostgreSQL, and
+              JWT-based security; prior internships at <strong>IBM</strong> and <strong>PearlThoughts</strong>.
+            </p>
+          </div>
+          <div class="stats reveal">
+            <div class="stat"><span class="num" data-count="6">0</span><span class="label">Months professional experience</span></div>
+            <div class="stat"><span class="num" data-count="2">0</span><span class="label">Years hands-on development</span></div>
+            <div class="stat"><span class="num" data-count="3000" data-suffix="+">0</span><span class="label">LinkedIn accounts supported by outreach platform</span></div>
+            <div class="stat"><span class="num" data-count="177">0</span><span class="label">Automated backend tests in RAG platform</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section alt" id="skills">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="mono">02.</span> Technical Skills</h2>
+        <div class="filters reveal" role="tablist" aria-label="Filter skills">
+          <button class="chip active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="chip" data-filter="lang" role="tab" aria-selected="false">Languages</button>
+          <button class="chip" data-filter="backend" role="tab" aria-selected="false">Backend &amp; APIs</button>
+          <button class="chip" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+          <button class="chip" data-filter="db" role="tab" aria-selected="false">Databases</button>
+          <button class="chip" data-filter="ai" role="tab" aria-selected="false">AI / RAG</button>
+          <button class="chip" data-filter="tools" role="tab" aria-selected="false">Cloud, Tools &amp; Fundamentals</button>
+        </div>
+
+        <div class="skill-groups">
+          <div class="skill-group reveal" data-group="lang">
+            <h3>Languages</h3>
+            <ul class="tags"><li>Java</li><li>SQL</li><li>JavaScript</li><li>TypeScript</li></ul>
+          </div>
+          <div class="skill-group reveal" data-group="backend">
+            <h3>Backend &amp; APIs</h3>
+            <ul class="tags">
+              <li>Spring Boot</li><li>Spring Security</li><li>Spring Data JPA / Hibernate</li><li>JDBC</li>
+              <li>REST APIs</li><li>Microservices</li><li>Maven</li><li>Apache Kafka</li><li>JWT (RS256)</li>
+              <li>OAuth 2.0</li><li>Argon2</li><li>CSRF</li><li>Cookie-based sessions</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal" data-group="frontend">
+            <h3>Frontend</h3>
+            <ul class="tags"><li>React.js</li><li>Next.js</li><li>HTML</li><li>CSS</li><li>Tailwind CSS</li></ul>
+          </div>
+          <div class="skill-group reveal" data-group="db">
+            <h3>Databases</h3>
+            <ul class="tags"><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Redis</li><li>pgvector</li></ul>
+          </div>
+          <div class="skill-group reveal" data-group="ai">
+            <h3>AI / RAG</h3>
+            <ul class="tags">
+              <li>Retrieval-Augmented Generation (RAG)</li><li>Text chunking</li><li>Embeddings</li>
+              <li>Vector search</li><li>Gemini</li><li>Ollama</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal" data-group="tools">
+            <h3>Cloud, Tools &amp; Fundamentals</h3>
+            <ul class="tags">
+              <li>AWS (S3)</li><li>Docker</li><li>Git</li><li>GitHub</li><li>Bitbucket</li><li>Jira</li>
+              <li>Render</li><li>Vercel</li><li>Postman</li><li>Swagger / OpenAPI</li><li>JUnit</li>
+              <li>Mockito</li><li>Integration Testing</li><li>Cursor</li><li>Claude</li><li>OOP</li>
+              <li>DSA</li><li>DBMS</li><li>Collections</li><li>Multithreading</li>
+              <li>Exception Handling</li><li>System Design</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="mono">03.</span> Work Experience</h2>
+
+        <div class="exp reveal">
+          <div class="exp-tabs" role="tablist" aria-label="Companies">
+            <button class="exp-tab active" role="tab" aria-selected="true" aria-controls="exp-coolboots" id="tab-coolboots">CoolBoots Media</button>
+            <button class="exp-tab" role="tab" aria-selected="false" aria-controls="exp-ibm" id="tab-ibm">IBM</button>
+            <button class="exp-tab" role="tab" aria-selected="false" aria-controls="exp-pearl" id="tab-pearl">PearlThoughts</button>
+          </div>
+
+          <div class="exp-panels">
+            <!-- CoolBoots -->
+            <article class="exp-panel active" id="exp-coolboots" role="tabpanel" aria-labelledby="tab-coolboots">
+              <header>
+                <h3>Java Full-Stack Developer <span class="at">@ CoolBoots Media Pvt. Ltd.</span></h3>
+                <p class="date mono">Jun 2026 – Nov 2026</p>
+              </header>
+              <ul class="tags small">
+                <li>Java</li><li>Spring Boot</li><li>Next.js</li><li>MongoDB</li><li>Python</li>
+                <li>AWS S3</li><li>REST APIs</li><li>ConnectSafely API</li><li>OpenWA</li>
+              </ul>
+              <div class="accordion">
+                <details open>
+                  <summary>LinkedIn Makeover</summary>
+                  <p>Developed customer-facing Next.js applications covering landing pages, payment funnels, subscription workflows, and order tracking. Built and maintained Spring Boot REST APIs for makeover workflows, payments, subscriptions, and business operations. Integrated AWS S3 for image and document uploads.</p>
+                </details>
+                <details>
+                  <summary>Makeover Admin Panel</summary>
+                  <p>Developed internal Next.js dashboards for order management, image uploads, reminders, rich-text notes, and operational workflow management.</p>
+                </details>
+                <details>
+                  <summary>HR LinkedIn Outreach</summary>
+                  <p>Contributed to an automated LinkedIn outreach platform integrated with ConnectSafely API, supporting the management of 3,000+ LinkedIn accounts. Implemented workflows for HR lead discovery, profile enrichment, personalized messaging, post discovery, likes, comments, and engagement activities.</p>
+                </details>
+                <details>
+                  <summary>Multi-Stage Follow-up Automation</summary>
+                  <p>Implemented configurable follow-up workflows with up to three follow-up stages, response tracking, reply detection, and campaign-based scheduling, including account-level execution controls.</p>
+                </details>
+                <details>
+                  <summary>Visibility Plus</summary>
+                  <p>Developed a Next.js-based application for reviewing and approving AI-generated LinkedIn posts, featuring interactive carousel functionality and MongoDB integration.</p>
+                </details>
+                <details>
+                  <summary>WhatsApp Automation</summary>
+                  <p>Integrated OpenWA with Python and Spring Boot-based workers to automate webinar registration messaging and campaign communication workflows.</p>
+                </details>
+              </div>
+            </article>
+
+            <!-- IBM -->
+            <article class="exp-panel" id="exp-ibm" role="tabpanel" aria-labelledby="tab-ibm" hidden>
+              <header>
+                <h3>Generative AI Developer Intern <span class="at">@ IBM</span></h3>
+                <p class="date mono">May 2025 – Aug 2025</p>
+              </header>
+              <ul class="tags small">
+                <li>Spring Boot</li><li>React.js</li><li>Python</li><li>Flask</li><li>REST APIs</li><li>Stable Diffusion</li>
+              </ul>
+              <ul class="bullets">
+                <li>Developed a full-stack GenAI application using React.js and Spring Boot.</li>
+                <li>Built a Python Flask microservice for Stable Diffusion-based image generation with REST integration.</li>
+              </ul>
+              <div class="links">
+                <a class="link-btn" href="https://github.com/Karanchaurasiya-012/GenAI-Microservices-Image-Generator" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </article>
+
+            <!-- PearlThoughts -->
+            <article class="exp-panel" id="exp-pearl" role="tabpanel" aria-labelledby="tab-pearl" hidden>
+              <header>
+                <h3>Frontend Developer Intern <span class="at">@ PearlThoughts</span></h3>
+                <p class="date mono">July 2025 – Aug 2025</p>
+              </header>
+              <ul class="tags small">
+                <li>React.js</li><li>JavaScript</li><li>Context API</li><li>Vite</li><li>CSS3</li>
+              </ul>
+              <ul class="bullets">
+                <li>Developed responsive React.js interfaces for a doctor appointment platform.</li>
+                <li>Implemented authentication, search, dashboard modules, and state management using Context API.</li>
+              </ul>
+              <div class="links">
+                <a class="link-btn" href="https://github.com/Karanchaurasiya-012/medibook-frontend" target="_blank" rel="noopener">GitHub ↗</a>
+                <a class="link-btn" href="https://medibook-frontend-phi.vercel.app/" target="_blank" rel="noopener">Live App ↗</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section alt" id="projects">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="mono">04.</span> Projects</h2>
+
+        <article class="project reveal">
+          <div class="project-head">
+            <div>
+              <p class="eyebrow">Featured Project</p>
+              <h3>Document Intelligence RAG Platform</h3>
+            </div>
+            <div class="links">
+              <a class="link-btn" href="https://github.com/Karanchaurasiya-012/RAG-Application" target="_blank" rel="noopener">GitHub ↗</a>
+              <a class="link-btn primary" href="https://rag-application-ruby.vercel.app/" target="_blank" rel="noopener">Live App ↗</a>
+            </div>
+          </div>
+
+          <ul class="tags small">
+            <li>Spring Boot</li><li>Next.js</li><li>PostgreSQL</li><li>pgvector</li><li>Redis</li>
+            <li>JWT</li><li>AWS S3</li><li>Docker</li>
+          </ul>
+
+          <div class="arch" aria-label="Architecture overview">
+            <div class="arch-node">Next.js SPA<small>Vercel</small></div>
+            <div class="arch-arrow" aria-hidden="true">→</div>
+            <div class="arch-stack">
+              <div class="arch-node">Auth Service</div>
+              <div class="arch-node">Processing / Ingestion</div>
+              <div class="arch-node">RAG Query</div>
+              <small>Spring Boot · Render</small>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">→</div>
+            <div class="arch-stack">
+              <div class="arch-node">PostgreSQL + pgvector</div>
+              <div class="arch-node">Redis</div>
+              <div class="arch-node">AWS S3</div>
+            </div>
+          </div>
+
+          <div class="feature-grid">
+            <div class="feature">
+              <h4>Architecture</h4>
+              <p>Built a 3-service Spring Boot backend (Auth, Processing/Ingestion, RAG Query) plus a Next.js SPA for private PDF Q&amp;A, deployed on Render (APIs + Redis) and Vercel (frontend).</p>
+            </div>
+            <div class="feature">
+              <h4>Security</h4>
+              <p>Secured the system with RS256 JWT, Argon2 hashing, CSRF, cookie sessions, and cross-host Bearer access so only authenticated owners can upload documents and query their own data.</p>
+            </div>
+            <div class="feature">
+              <h4>Ingestion Pipeline</h4>
+              <p>Implemented PDF ingest with PII detect/mask, ~600-token chunks (~80 overlap), 1024-d embeddings (Gemini/Ollama), pgvector HNSW cosine search, and S3 storage of original PDFs.</p>
+            </div>
+            <div class="feature">
+              <h4>Grounded Chat &amp; Testing</h4>
+              <p>Delivered grounded chat with owner-scoped retrieval, citation validation against retrieved chunks, and Redis cache keys scoped by user/profile; backed by 177 automated backend tests run with 0 failures in audit.</p>
+            </div>
+          </div>
+        </article>
+
+        <div class="mini-projects">
+          <article class="mini reveal">
+            <p class="eyebrow">IBM Internship</p>
+            <h3>GenAI Microservices Image Generator</h3>
+            <p>Full-stack GenAI application using React.js and Spring Boot, with a Python Flask microservice for Stable Diffusion-based image generation over REST.</p>
+            <ul class="tags small"><li>Spring Boot</li><li>React.js</li><li>Flask</li><li>Stable Diffusion</li></ul>
+            <div class="links">
+              <a class="link-btn" href="https://github.com/Karanchaurasiya-012/GenAI-Microservices-Image-Generator" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+          <article class="mini reveal">
+            <p class="eyebrow">PearlThoughts Internship</p>
+            <h3>MediBook — Doctor Appointment Platform</h3>
+            <p>Responsive React.js interfaces with authentication, search, dashboard modules, and state management using Context API.</p>
+            <ul class="tags small"><li>React.js</li><li>Context API</li><li>Vite</li><li>CSS3</li></ul>
+            <div class="links">
+              <a class="link-btn" href="https://github.com/Karanchaurasiya-012/medibook-frontend" target="_blank" rel="noopener">GitHub ↗</a>
+              <a class="link-btn primary" href="https://medibook-frontend-phi.vercel.app/" target="_blank" rel="noopener">Live App ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="mono">05.</span> Education &amp; Certifications</h2>
+        <div class="edu-grid">
+          <div class="timeline">
+            <div class="tl-item reveal">
+              <span class="tl-dot"></span>
+              <p class="date mono">July 2022 – June 2026</p>
+              <h3>B.Tech – CSE (AI &amp; ML)</h3>
+              <p class="muted">Dronacharya Group of Institutions</p>
+            </div>
+            <div class="tl-item reveal">
+              <span class="tl-dot"></span>
+              <p class="date mono">May 2021 – July 2022</p>
+              <h3>Senior Secondary (Class XII)</h3>
+              <p class="muted">Aatmdeep Vidyalaya</p>
+            </div>
+          </div>
+          <div class="certs">
+            <div class="cert reveal"><span class="cert-icon">✓</span><div><h4>Java</h4><p>HackerRank</p></div></div>
+            <div class="cert reveal"><span class="cert-icon">✓</span><div><h4>Generative AI</h4><p>IBM</p></div></div>
+            <div class="cert reveal"><span class="cert-icon">✓</span><div><h4>Frontend Development</h4><p>PearlThoughts</p></div></div>
+            <div class="cert reveal"><span class="cert-icon">✓</span><div><h4>Cyber Security</h4><p>Cisco</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section alt" id="contact">
+      <div class="container contact">
+        <h2 class="section-title center reveal"><span class="mono">06.</span> Get In Touch</h2>
+        <p class="contact-sub reveal">Feel free to reach out by email, phone, or LinkedIn.</p>
+        <div class="contact-cards">
+          <div class="c-card reveal">
+            <h4>Email</h4>
+            <a href="mailto:karanchaurasiya.012@gmail.com">karanchaurasiya.012@gmail.com</a>
+            <button class="copy-btn" data-copy="karanchaurasiya.012@gmail.com">Copy</button>
+          </div>
+          <div class="c-card reveal">
+            <h4>Phone</h4>
+            <a href="tel:+917651912532">+91 7651912532</a>
+            <button class="copy-btn" data-copy="+91 7651912532">Copy</button>
+          </div>
+          <div class="c-card reveal">
+            <h4>LinkedIn</h4>
+            <a href="https://www.linkedin.com/in/karan-chaurasiya-74516232b/" target="_blank" rel="noopener">karan-chaurasiya-74516232b</a>
+          </div>
+          <div class="c-card reveal">
+            <h4>GitHub</h4>
+            <a href="https://github.com/Karanchaurasiya-012" target="_blank" rel="noopener">Karanchaurasiya-012</a>
+          </div>
+        </div>
+        <a href="mailto:karanchaurasiya.012@gmail.com" class="btn btn-primary big reveal">Say Hello</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Karan Chaurasiya</p>
+      <a href="#home" class="to-top" aria-label="Back to top">↑ Top</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
